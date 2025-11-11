@@ -1,0 +1,43 @@
+### Find All Content
+GET http://localhost:8080/api/content
+
+
+### Get Content By Id
+GET http://localhost:8080/api/content/1
+
+### Filter By Keyword
+GET http://localhost:8080/api/content/filter/Spring
+
+
+### Create New Content
+POST http://localhost:8080/api/content
+Content-Type: application/json
+
+{
+  "id": 2,
+  "title": "My Second",
+  "Description": "2nd blog post",
+  "status": "IDEA",
+  "contentType": "ARTICLE",
+  "dateCreated": "2025-11-07T09:34:08.992661",
+  "dateUpdated": null,
+  "url": ""
+}
+
+### Update Existing Content
+PUT http://localhost:8080/api/content/2
+Content-Type: application/json
+
+{
+  "id": 2,
+  "title": "My @ Second",
+  "Description": "2nd blog post",
+  "status": "IDEA",
+  "contentType": "ARTICLE",
+  "dateCreated": "2025-11-07T09:34:08.992661",
+  "dateUpdated": null,
+  "url": ""
+}
+
+### Delete By Id
+DELETE http://localhost:8080/api/content/2
